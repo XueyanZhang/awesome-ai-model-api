@@ -19,6 +19,7 @@ If this list helps you, please give it a star ⭐
   - [CloudGPU](#cloudgpu)
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
+  - [CoderPlan](#coderplan)
   - [Deepinfra](#deepinfra)
   - [Giky API](#giky-api)
   - [TokenScope](#tokenscope)
@@ -135,6 +136,13 @@ Code By AI is a pay-per-token API gateway for AI coding agents: one API key and 
 CodeI Lab is a third-party GPT API gateway for coding agents that bills discounted credit for GPT-6 Astra/Sol, GPT-6.1 Sol/Terra and GPT-5.6 Sol/Terra over OpenAI or Claude protocols, configured for Claude Code, Codex CLI or OpenCode with one command.
 
 [Home](https://www.codeilab.com/)
+
+### CoderPlan
+CoderPlan is an independent pay-as-you-go API platform for coding agents (Claude Code, Cursor, Codex CLI, Gemini CLI): monthly-plan-level prices billed per API use (¥1 = $1 credit), cache-optimized pricing with per-request records of model, tokens and cache savings, credits that never expire, and unused credits refundable.
+
+[Home](https://coderplan.ai/) |
+[Models](https://coderplan.ai/pricing) |
+[Pricing](https://coderplan.ai/pricing)
 
 ### Deepinfra
 DeepInfra is a powerful machine learning platform that offers fast and scalable inference for top AI models.
