@@ -43,6 +43,7 @@ If this list helps you, please give it a star ⭐
   - [Llama 2 Chat](#llama-2-chat)
   - [Ollama.ai](#ollamaai)
   - [Free LLM API Hub](#free-llm-api-hub)
+  - [ai-panel](#ai-panel)
 - [DIY](#diy)
   - [Amazon Web Service](#amazon-web-service)
   - [Google Cloud](#google-cloud)
@@ -302,6 +303,13 @@ Free LLM API Hub is an open dataset (MIT) of AI model API providers that offer f
 
 [Home](https://freellmapihub.com/) |
 [Models](https://freellmapihub.com/api/) |
+[Pricing](#)
+
+### ai-panel
+ai-panel is an MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) and React. It provides OpenAI- and Anthropic-compatible endpoints with cross-protocol conversion, an upstream key pool with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
+[Home](https://github.com/ai-dashboad/ai-panel) |
+[Models](https://docs.ai.dtok.io) |
 [Pricing](#)
 
 ## DIY
