@@ -281,6 +281,14 @@ Plugsky is an OpenAI-compatible API platform with 39 public model IDs behind one
 [Pricing](https://plugsky.com/pricing) |
 [Enterprise API](https://plugsky.com/enterprise/ai-api-package)
 
+### CLōD
+CLōD is an OpenAI-compatible API platform (base `https://api.clod.io/v1`) for text, image and video models on one prepaid key, with a remote MCP server at `https://api.clod.io/mcp`. It has a free tier with no card: 3 free text models (Gemma 4 31B, Qwen 3.5 9B, Trinity Mini) with 50 requests and 200K tokens per day, plus 5 free images and 3 free videos per day. Vendor-submitted; verify independently.
+
+[Home](https://clod.io) |
+[Models](https://api.clod.io/v1/models) |
+[Pricing](https://clod.io/pricing) |
+[Examples](https://github.com/lod-io/clod-examples)
+
 ## Open Source Projects
 
 ### Llama 2 Chat
