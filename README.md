@@ -20,6 +20,7 @@ If this list helps you, please give it a star ⭐
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
   - [Deepinfra](#deepinfra)
+  - [Gorizont AI](#gorizont-ai)
   - [Giky API](#giky-api)
   - [TokenScope](#tokenscope)
   - [Heabsy](#heabsy)
@@ -288,6 +289,13 @@ Plugsky is an OpenAI-compatible API platform with 39 public model IDs behind one
 [Models](https://api.plugsky.com/v1/models) |
 [Pricing](https://plugsky.com/pricing) |
 [Enterprise API](https://plugsky.com/enterprise/ai-api-package)
+
+### Gorizont AI
+Gorizont AI is an OpenAI-compatible API gateway serving uncensored / abliterated open models (DeepSeek, GLM, Kimi, Qwen) alongside general-purpose chat and vision models, with 1M-token context, per-token pay-as-you-go USD pricing, no KYC and crypto top-ups.
+
+[Home](https://gorizont-ai.duckdns.org/) |
+[Models](https://gorizont-ai.duckdns.org/prices.json) |
+[Pricing](https://gorizont-ai.duckdns.org/#pricing)
 
 ## Open Source Projects
 
