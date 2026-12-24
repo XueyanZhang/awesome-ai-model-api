@@ -40,6 +40,7 @@ If this list helps you, please give it a star ⭐
   - [Vectoree](#vectoree)
   - [Voice Infra by miraiminds](#voice-infra-by-miraiminds)
   - [XiuRouter](#xiurouter)
+  - [QCode](#qcode)
 - [Open Source Projects](#open-source-projects)
   - [Llama 2 Chat](#llama-2-chat)
   - [Ollama.ai](#ollamaai)
@@ -288,6 +289,14 @@ Plugsky is an OpenAI-compatible API platform with 39 public model IDs behind one
 [Models](https://api.plugsky.com/v1/models) |
 [Pricing](https://plugsky.com/pricing) |
 [Enterprise API](https://plugsky.com/enterprise/ai-api-package)
+
+### QCode
+QCode is an independent API service for AI coding tools such as Claude Code, Codex CLI and Gemini CLI, with Anthropic Messages, OpenAI and Gemini protocol endpoints and regional routing (api.qcode.cc, asia.qcode.cc, us.qcode.cc). Personal plans from $9 / 30 days; pay-as-you-go packs from $4 (7 days). Vendor-submitted.
+
+[Home](https://qcode.cc) |
+[Models](https://qcode.cc/en/models) |
+[Docs](https://docs.qcode.cc) |
+[Pricing](https://qcode.cc/en/models)
 
 ## Open Source Projects
 
