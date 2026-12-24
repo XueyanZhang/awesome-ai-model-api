@@ -20,6 +20,7 @@ If this list helps you, please give it a star ⭐
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
   - [Deepinfra](#deepinfra)
+  - [FreeTheAI](#freetheai)
   - [Giky API](#giky-api)
   - [TokenScope](#tokenscope)
   - [Heabsy](#heabsy)
@@ -143,6 +144,13 @@ DeepInfra is a powerful machine learning platform that offers fast and scalable 
 [Home](https://deepinfra.com/) |
 [Models](https://deepinfra.com/models) |
 [Pricing](https://deepinfra.com/pricing)
+
+### FreeTheAI
+FreeTheAI is an AI model marketplace with one OpenAI-compatible API key for models from many providers, including GLM 5.3, Kimi K3, MiniMax M3 and GPT-5.4 mini. Usage is billed per token from one wallet, with deposits from $5 by crypto or card, and the API also accepts Anthropic Messages and Gemini request formats.
+
+[Home](https://freetheai.org) |
+[Models](https://freetheai.org/models) |
+[Pricing](https://freetheai.org/plans)
 
 ### Giky API
 Giky API offers asynchronous image and video generation for developers. A server-side bearer key authorizes task submission, and clients keep the returned task ID to poll status. Generation uses metered prepaid credits.
