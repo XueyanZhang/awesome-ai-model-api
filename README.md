@@ -13,6 +13,7 @@ If this list helps you, please give it a star ⭐
   - [Azure OpenAI](#azure-openai)
   - [GooseAI](#goose-ai)
   - [OpenAI](#openai)
+  - [Seb AI](#seb-ai)
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
   - [AssetFeed](#assetfeed)
@@ -88,6 +89,13 @@ Replicate provides a platform to run AI models in the cloud at scale.
 [Home](https://replicate.ai/) |
 [Models](https://replicate.ai/models) |
 [Pricing](https://replicate.ai/pricing)
+
+### Seb AI
+Free AI chat, no sign-up; free models S1 Mini, S1, S1 Pro, S2, Coder, S3; premium S4, S4.1; all models trained by Seb AI Inc. API https://sebaioffical.lovable.app/api/sebaiapi supports tools and reasoning.
+
+[Home](https://sebaioffical.lovable.app) |
+[Models](https://sebaioffical.lovable.app) |
+[Pricing](https://sebaioffical.lovable.app)
 
 ### Stability.ai
 Stability.ai is an AI platform that helps businesses automate decision-making processes.
