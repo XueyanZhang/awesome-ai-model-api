@@ -25,6 +25,7 @@ If this list helps you, please give it a star ⭐
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
   - [Impact Relay](#impact-relay)
+  - [Kantro](#kantro)
   - [Kunavo](#kunavo)
   - [Luger](#luger)
   - [11book](#11book)
@@ -179,6 +180,14 @@ Impact Relay is a hosted OpenAI-compatible API gateway with one API key and one 
 [Home](https://impact-relay.com/) |
 [Models](https://impact-relay.com/models) |
 [Docs](https://impact-relay.com/docs)
+
+### Kantro
+Kantro is a hosted API gateway speaking native OpenAI (/v1/chat/completions, /v1/responses) and Anthropic (/v1/messages) protocols on one prepaid Bearer key, with pay-as-you-go billing, scoped sub-keys with spend limits via /v1/keys, a public status page, and the kantro-setup CLI.
+
+[Home](https://kantro.dev/) |
+[Models](https://kantro.dev/models) |
+[Pricing](https://kantro.dev/pricing) |
+[Docs](https://kantro.dev/docs)
 
 ### Kunavo
 Kunavo is an independent OpenAI-compatible API gateway with prepaid usage billing, grouped API keys, and per-key usage records.
