@@ -285,9 +285,9 @@ Plugsky is an OpenAI-compatible API platform with 39 public model IDs behind one
 ### Gorizont AI
 Gorizont AI is an OpenAI-compatible API gateway serving uncensored / abliterated open models (DeepSeek, GLM, Kimi, Qwen) alongside general-purpose chat and vision models, with 1M-token context, per-token pay-as-you-go USD pricing, no KYC and crypto top-ups.
 
-[Home](https://gorizont-ai.duckdns.org/) |
-[Models](https://gorizont-ai.duckdns.org/prices.json) |
-[Pricing](https://gorizont-ai.duckdns.org/#pricing)
+[Home](https://gorizontai.com/) |
+[Models](https://gorizontai.com/prices.json) |
+[Pricing](https://gorizontai.com/#pricing)
 
 ## Open Source Projects
 
