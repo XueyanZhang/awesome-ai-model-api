@@ -200,7 +200,7 @@ Luger is a prepaid, pay-per-use Chat Completions API in the OpenAI format (strea
 [Pricing](https://11book.ai/pricing)
 
 ### MartLLM
-MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) and Anthropic Messages endpoints on one key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models, plus image, video, music and speech models; each request is billed at what its provider charged.
+MartLLM is a prepaid API with OpenAI-compatible (Chat Completions, Responses) and Anthropic Messages endpoints on one key for GPT, Claude, Gemini, DeepSeek, Qwen and uncensored text models, plus image, video, music and speech models; the price shown for a request is the price you pay for it.
 
 [Home](https://martllm.com/) |
 [Models](https://martllm.com/models) |
