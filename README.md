@@ -15,6 +15,7 @@ If this list helps you, please give it a star ⭐
   - [OpenAI](#openai)
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
+  - [API.market](#apimarket)
   - [AssetFeed](#assetfeed)
   - [CloudGPU](#cloudgpu)
   - [Code By AI](#code-by-ai)
@@ -111,6 +112,13 @@ AIWave is a hosted OpenAI-compatible API gateway focused on Chinese model routes
 Brocoding is a pay-per-token OpenAI-compatible gateway with one key for about 20 models, including Claude, GPT, Gemini, DeepSeek and Grok, at prices below the official ones; a one-command installer wires it into T3 Code, Claude Code, Codex and OpenCode.
 
 [Home](https://brocod.ing) | [Models](https://brocod.ing/models) | [Pricing](https://brocod.ing/models)
+### API.market
+API.market is an API marketplace with AI model and data APIs from many sellers, with keys, billing and docs handled in one place. Its MCP gateway lets Claude, Cursor and other agents call the APIs. Each API has its own free or paid plans.
+
+[Home](https://api.market/) |
+[Models](https://api.market/category/ai-models-inference) |
+[MCP](https://api.market/mcp)
+
 ### AssetFeed
 AssetFeed provides its own embedding, reranker and OCR models for developers, with OpenAI-compatible embeddings and chat endpoints and a Cohere-style rerank endpoint, plus an AI text detector API. Free accounts get 100 credits a month.
 
