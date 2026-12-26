@@ -16,6 +16,7 @@ If this list helps you, please give it a star ⭐
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
   - [AssetFeed](#assetfeed)
+  - [AzYun](#azyun)
   - [CloudGPU](#cloudgpu)
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
@@ -117,6 +118,14 @@ AssetFeed provides its own embedding, reranker and OCR models for developers, wi
 [Home](https://assetfeed.com/) |
 [Models](https://assetfeed.com/models) |
 [Pricing](https://assetfeed.com/pricing)
+
+### AzYun
+
+A unified AI API gateway that gives developers one standard API protocol for OpenAI, Claude, Gemini and other leading models, with high-concurrency load balancing and team collaboration. Pricing is pay-as-you-go in USD, at a flat 1.5x the upstream official list price.
+
+[Home](https://www.azyun.com) |
+[Models](https://www.azyun.com/pricing) |
+[Pricing](https://www.azyun.com/pricing)
 
 ### CloudGPU
 CloudGPU provides an OpenAI-compatible model API for developers.
