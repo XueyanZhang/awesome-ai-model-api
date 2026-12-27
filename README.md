@@ -15,6 +15,8 @@ If this list helps you, please give it a star ⭐
   - [OpenAI](#openai)
   - [Stability.ai](#stabilityai)
 - [API Platform](#api-platform)
+  - [AIWave](#aiwave)
+  - [Brocoding](#brocoding)
   - [AssetFeed](#assetfeed)
   - [CloudGPU](#cloudgpu)
   - [Code By AI](#code-by-ai)
@@ -33,6 +35,7 @@ If this list helps you, please give it a star ⭐
   - [Modelflare](#modelflare)
   - [NLP Cloud](#nlp-cloud)
   - [Outrun AI](#outrun-ai)
+  - [MuAPI](#muapi)
   - [Replicate](#replicate)
   - [RunAPI](#runapi)
   - [Teapot Router](#teapot-router)
@@ -40,6 +43,7 @@ If this list helps you, please give it a star ⭐
   - [Vectoree](#vectoree)
   - [Voice Infra by miraiminds](#voice-infra-by-miraiminds)
   - [XiuRouter](#xiurouter)
+  - [Plugsky](#plugsky)
 - [Open Source Projects](#open-source-projects)
   - [Llama 2 Chat](#llama-2-chat)
   - [Ollama.ai](#ollamaai)
@@ -59,7 +63,7 @@ Anthropic is a research organization focused on ensuring artificial general inte
 
 [Home](https://www.anthropic.com/) |
 [Models](#) |
-[Pricing](#)
+[Pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 
 ### Azure OpenAI
 Microsoft Azure offers a comprehensive suite of cloud AI services.
@@ -94,7 +98,7 @@ Stability.ai is an AI platform that helps businesses automate decision-making pr
 
 [Home](https://stability.ai/) |
 [Models](https://stability.ai/product) |
-[Pricing](#)
+[Pricing](https://platform.stability.ai/pricing)
 
 ## API Platform
 A wide range selection of readily supported model.
@@ -303,7 +307,7 @@ Ollama.ai is an open-source project for building AI models.
 
 [Home](https://ollama.ai/) |
 [Models](#) |
-[Pricing](#)
+[Pricing](https://ollama.com/pricing)
 
 ### Free LLM API Hub
 Free LLM API Hub is an open dataset (MIT) of AI model API providers that offer free tiers or trial credits, with a check date and a link to the provider's docs for each entry.
