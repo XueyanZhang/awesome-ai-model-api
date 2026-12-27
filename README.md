@@ -154,7 +154,7 @@ Giky API offers asynchronous image and video generation for developers. A server
 [Pricing](https://gikyapi.com/pricing/)
 
 ### GreenPT
-GreenPT serves open-weight language models through an OpenAI-compatible API. The default endpoint runs in the EU, with a separate US endpoint for selected models.
+GreenPT serves [DeepSeek V4.1 Flash 1214](https://greenpt.com/models/deepseek-v4-1-flash-1214) and [GLM-5.4](https://greenpt.com/models/glm-5-4) through an OpenAI-compatible API with EU inference by default.
 
 [Home](https://greenpt.com/) |
 [Models](https://docs.greenpt.ai/models) |
