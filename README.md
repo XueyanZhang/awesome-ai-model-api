@@ -21,6 +21,7 @@ If this list helps you, please give it a star ⭐
   - [CodeI Lab](#codeilab)
   - [Deepinfra](#deepinfra)
   - [Giky API](#giky-api)
+  - [GreenPT](#greenpt)
   - [TokenScope](#tokenscope)
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
@@ -151,6 +152,13 @@ Giky API offers asynchronous image and video generation for developers. A server
 [Models](https://gikyapi.com/models/) |
 [API quickstart](https://gikyapi.com/docs/) |
 [Pricing](https://gikyapi.com/pricing/)
+
+### GreenPT
+GreenPT serves open-weight language models through an OpenAI-compatible API. The default endpoint runs in the EU, with a separate US endpoint for selected models.
+
+[Home](https://greenpt.com/) |
+[Models](https://docs.greenpt.ai/models) |
+[Pricing](https://docs.greenpt.ai/pricing)
 
 ### TokenScope
 TokenScope is an AI model API channel aggregation and price comparison platform, helping developers find the cheapest and most reliable API providers across 159+ channels and 16,000+ models.
