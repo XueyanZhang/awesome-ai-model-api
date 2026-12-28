@@ -31,6 +31,7 @@ If this list helps you, please give it a star ⭐
   - [MartLLM](#martllm)
   - [ModelFold](#modelfold)
   - [Modelflare](#modelflare)
+  - [NexRoute](#nexroute)
   - [NLP Cloud](#nlp-cloud)
   - [Outrun AI](#outrun-ai)
   - [Replicate](#replicate)
@@ -218,6 +219,13 @@ Modelflare is a hosted OpenAI-compatible API gateway with one API key for GPT, C
 [Models](https://docs.modelflare.dev/models/) |
 [Pricing](https://modelflare.dev/pricing)
 
+### NexRoute
+
+NexRoute is a pay-as-you-go OpenAI-compatible API gateway with one key for open-weight chat, embedding, image and speech models (gpt-oss, Qwen, GLM, Gemma, Llama, FLUX, Whisper), billed in USD with a balance that does not expire and no subscription; a $0.30 credit is given once for linking a Telegram account.
+
+[Home](https://nexroute.run/) |
+[Models](https://nexroute.run/v1/models) |
+[Pricing](https://nexroute.run/#pricing)
 ### NLP Cloud
 NLP Cloud offers high performance NLP API based on top-tier ML models.
 
