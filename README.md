@@ -32,6 +32,7 @@ If this list helps you, please give it a star ⭐
   - [ModelFold](#modelfold)
   - [Modelflare](#modelflare)
   - [NLP Cloud](#nlp-cloud)
+  - [NOA AI Gateway](#noa-ai-gateway)
   - [Outrun AI](#outrun-ai)
   - [Replicate](#replicate)
   - [RunAPI](#runapi)
@@ -225,6 +226,14 @@ NLP Cloud offers high performance NLP API based on top-tier ML models.
 [Models](https://nlpcloud.io/models) |
 [Pricing](https://nlpcloud.io/pricing)
 
+
+### NOA AI Gateway
+NOA AI Gateway is a multi-vendor AI API gateway covering 91 models across OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Zhipu GLM, Kimi, Grok, and MiniMax, with 60 public channels, long-context and cache-rate disclosure, and bilingual quickstart and troubleshooting docs. Not available in mainland China.
+
+[Home](https://savemonery.com/en/) |
+[Models](https://noa.savemonery.com/model-plaza) |
+[Pricing](https://savemonery.com/en/calculator/) |
+[Docs](https://havetokens.com/en/)
 
 ### Outrun AI
 Outrun AI is a prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.
