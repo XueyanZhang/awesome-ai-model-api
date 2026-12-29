@@ -20,6 +20,7 @@ If this list helps you, please give it a star ⭐
   - [Code By AI](#code-by-ai)
   - [CodeI Lab](#codeilab)
   - [Deepinfra](#deepinfra)
+  - [Fruit AI Relay](#fruit-ai-relay)
   - [Giky API](#giky-api)
   - [TokenScope](#tokenscope)
   - [Heabsy](#heabsy)
@@ -143,6 +144,13 @@ DeepInfra is a powerful machine learning platform that offers fast and scalable 
 [Home](https://deepinfra.com/) |
 [Models](https://deepinfra.com/models) |
 [Pricing](https://deepinfra.com/pricing)
+
+### Fruit AI Relay
+Fruit AI Relay (水果 AI 中转站) is a hosted API relay with OpenAI- and Anthropic-compatible endpoints that gives developers one key for Claude, GPT, Gemini, DeepSeek and open-source models, billed per token from a prepaid USD balance topped up with Alipay. Operator-submitted; verify independently.
+
+[Home](https://www.cscxigua.com/) |
+[Models](https://www.cscxigua.com/hub-api/catalog) |
+[Pricing](https://www.cscxigua.com/pricing)
 
 ### Giky API
 Giky API offers asynchronous image and video generation for developers. A server-side bearer key authorizes task submission, and clients keep the returned task ID to poll status. Generation uses metered prepaid credits.
