@@ -25,6 +25,7 @@ If this list helps you, please give it a star ⭐
   - [Heabsy](#heabsy)
   - [Hugging Face](#hugging-face)
   - [Impact Relay](#impact-relay)
+  - [IZITOK](#izitok)
   - [Kunavo](#kunavo)
   - [Luger](#luger)
   - [11book](#11book)
@@ -179,6 +180,13 @@ Impact Relay is a hosted OpenAI-compatible API gateway with one API key and one 
 [Home](https://impact-relay.com/) |
 [Models](https://impact-relay.com/models) |
 [Docs](https://impact-relay.com/docs)
+
+### IZITOK
+IZITOK is a prepaid API for video, image, voice and text models on one key. You can ask for the price of a request before running it and set a cost limit.
+
+[Home](https://izitok.com/) |
+[Models](https://izitok.com/models/) |
+[Pricing](https://izitok.com/pricing/)
 
 ### Kunavo
 Kunavo is an independent OpenAI-compatible API gateway with prepaid usage billing, grouped API keys, and per-key usage records.
