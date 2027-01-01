@@ -37,6 +37,7 @@ If this list helps you, please give it a star ⭐
   - [RunAPI](#runapi)
   - [Teapot Router](#teapot-router)
   - [Together.ai](#togetherai)
+  - [UnlimLLM](#unlimllm)
   - [Vectoree](#vectoree)
   - [Voice Infra by miraiminds](#voice-infra-by-miraiminds)
   - [XiuRouter](#xiurouter)
@@ -259,6 +260,14 @@ Together AI provides a platform for collaborative AI development.
 [Home](https://together.ai/) |
 [Models](https://together.ai/models) |
 [Pricing](https://together.ai/pricing)
+
+### UnlimLLM
+UnlimLLM provides an OpenAI-compatible API with 24-hour DeepSeek plans and token-based billing for GPT and Claude. API keys are issued through Telegram.
+
+[Home](https://unlimllm.mooo.com/) |
+[Models](https://unlimllm.mooo.com/models) |
+[Pricing](https://unlimllm.mooo.com/shop.json)
+
 
 ### Vectoree
 Vectoree is a pay-as-you-go OpenAI-compatible gateway for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek, plus auth, Postgres and object storage, a CLI and agent skill, and a $5 welcome credit after CLI login and project link.
