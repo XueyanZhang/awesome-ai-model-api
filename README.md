@@ -100,6 +100,10 @@ Stability.ai is an AI platform that helps businesses automate decision-making pr
 A wide range selection of readily supported model.
 Deploy your fine-tuned model for
 
+### Veselo AI
+Veselo AI is a unified OpenAI (`/v1`) and Anthropic (`/v1/messages`) API gateway to 306+ live models across 28+ vendors (Claude 5.6, GPT-5.6, Gemini 4, DeepSeek V4.1, Qwen 4 Max, GLM-5.4, Kimi K3.1, video, image, TTS, STT, and rerank), plus a remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`).
+
+[Home](https://veselo.ai/en/) | [Models](https://veselo.ai/v1/models) | [GitHub](https://github.com/KOLAYDER69/veselo-ai)
 ### AIWave
 AIWave is a hosted OpenAI-compatible API gateway focused on Chinese model routes, with one USD balance, dated pricing, and request-level usage records.
 
