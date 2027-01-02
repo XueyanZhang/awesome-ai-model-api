@@ -35,6 +35,7 @@ If this list helps you, please give it a star ⭐
   - [Outrun AI](#outrun-ai)
   - [Replicate](#replicate)
   - [RunAPI](#runapi)
+  - [SuperToken](#supertoken)
   - [Teapot Router](#teapot-router)
   - [Together.ai](#togetherai)
   - [Vectoree](#vectoree)
@@ -245,6 +246,13 @@ RunAPI is an OpenAI-compatible API platform for model APIs, media generation, an
 [Home](https://runapi.ai/) |
 [Models](https://runapi.ai/models) |
 [Pricing](https://runapi.ai/pricing)
+
+### SuperToken
+SuperToken is a prepaid multi-model AI API gateway with OpenAI-compatible (`/v1/chat/completions`) and Anthropic-compatible (`/v1/messages`) endpoints. Usage is paid with pay-as-you-go top-ups (QRIS, Indonesian virtual accounts, debit card, or USDC), with no monthly subscription.
+
+[Home](https://supertoken.id) |
+[Models](https://supertoken.id/models/) |
+[Pricing](https://supertoken.id/pricing/)
 
 ### Teapot Router
 Teapot Router is a hosted gateway for coding agents that speaks the Anthropic and OpenAI protocols on one key, with per-request cost, token, and latency logging, public machine-readable pricing, multi-upstream failover, and credit that never expires.
